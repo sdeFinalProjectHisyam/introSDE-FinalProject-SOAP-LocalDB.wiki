@@ -1,35 +1,28 @@
+# Introduction to Software Design and Engineering Final Project 
 Welcome to the introSDE-FinalProject-SOAP-LocalDB wiki!
-
-# introsde-2016-assignment-3
-For submission of assignment 03
 
 Student name: Muhamad Hisyam bin Saimin
 
 Email: muhamad.binsaimin@studenti.unitn.it
 
-For this assigment I alone.
-Used technologies: 
-*SOAP
-*Java
-*XML
-*JAX-WS
-*Java Persistence API (JPA)
+Local database layer communicates directly with the local database (SQLite DB). 
+Mainly this service includes persistence and retrieval related tasks. 
+The layer is developed using SOAP and below are the available SOAP services:
 
-This repository contains only the Java client app. The stub classes were generated using wsimport.
 
-The server project can be found in below link:
->> https://github.com/hisyamsaimin/introsde-2016-assignment-3-server
+Deployed heroku link : 
+>> https://mighty-spire-37813.herokuapp.com/ws/people?wsdl
 
-And the server is deployed @ https://salty-beach-23970.herokuapp.com/ws/people?wsdl
+## Available SOAP services 
 
-## Instruction on how to run the project:
+>>getPeopleList
+>>readMeasureTypes
+>>readPerson
+>>readMeasureHistoryId
+>>createPerson
+>>updatePersonHealthMeasureHistory
+>>deletePerson
+>>updateGoal
+>>readPersonHistory
+>>getGoalsList
 
-The program uses ant build-tool for running. 
-
-To execute the program, please clone this repository, open the terminal and run the following command in the root directory of the program:
-	
->> ant execute.client
-	
-The above command installs all dependencies and executes the client. 
-
-The client sends requests to the remote server running on Heroku and prints the results to the terminal and also saves them to logs in the root folder.
