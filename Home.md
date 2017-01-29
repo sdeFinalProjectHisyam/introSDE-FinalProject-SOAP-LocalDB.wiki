@@ -15,14 +15,14 @@ Deployed heroku link :
 
 ## Available SOAP services 
 
->>getPeopleList
->>readMeasureTypes
->>readPerson
->>readMeasureHistoryId
->>createPerson
->>updatePersonHealthMeasureHistory
->>deletePerson
->>updateGoal
->>readPersonHistory
->>getGoalsList
+- getPeopleList
+- readMeasureTypes
+- readPerson
+- readMeasureHistoryId
+- createPerson
+- updatePersonHealthMeasureHistory
+- deletePerson
+- updateGoal
+- readPersonHistory
+- getGoalsList
 
