@@ -5,8 +5,8 @@ Student name: Muhamad Hisyam bin Saimin
 
 Email: muhamad.binsaimin@studenti.unitn.it
 
-Local database layer communicates directly with the local database (SQLite DB). 
-Mainly this service includes persistence and retrieval related tasks. 
+Local database layer communicates directly with the local database (SQLite DB). <br />
+Mainly this service includes persistence and retrieval related tasks. <br />
 The layer is developed using SOAP and below are the available SOAP services:
 
 
